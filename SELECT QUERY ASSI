@@ -1,0 +1,29 @@
+Create a table with following columns:
+Shopping:
+Shop id        shop name       item name       item no       price      order id
+Write a select query with conditional statement to select item no greater than two also should have price lesser than 500
+2. For the above table, write a query to get the data which has prices 50,100,150,200
+
+Create Database Shopping;
+Use Shopping;
+
+Create Table Shopping (
+    shop_id Int,
+    shop_name Varchar(100),
+    item_name Varchar(100),
+    item_no Int,
+    price Decimal(10,2),
+    order_id Int
+);
+
+Select * from Shopping;
+
+Insert Into Shopping Values
+(1, 'NILGRIS', 'Pen', 1, 20.00, 101),
+(2, 'NLGRIS', 'Notebook', 3, 120.00, 102),
+(3, 'MK Super Market', 'Bag', 5, 800.00, 103),
+(4, 'MK Super Market', 'Bottle', 4, 250.00, 104);
+
+Select  * From Shopping Where item_no > 2 And price < 500;
+
+Select * From Shopping Where price Between 50 And 200;
